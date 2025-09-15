@@ -1,0 +1,31 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+HTTP Request for session analytics,1000,14,13,25,26,30,6,62,0.000%,2.00197,0.73,0.27
+HTTP Request for trainer analytics,1000,24,23,39,44,51,10,74,0.000%,2.00197,1.28,0.27
+HTTP Request for workshop analytics,1000,10,9,16,20,23,5,52,0.000%,2.00204,0.72,0.28
+HTTP Request for participants analytics overview,1000,16,13,26,33,41,8,57,0.000%,2.00202,1.80,0.31
+HTTP Request for sessions analytics list,1000,13,11,21,26,32,7,59,0.000%,2.00205,1.44,0.29
+HTTP Request for sessions analytics overview,1000,18,16,29,35,48,10,62,0.000%,2.00205,1.42,0.30
+HTTP Request for session analytics in a session,1000,15,14,22,26,41,9,58,0.000%,2.00208,14.15,0.30
+HTTP Request for trainer analytics list,1000,17,15,25,28,38,11,56,0.000%,2.00209,1.28,0.28
+HTTP Request for trainer analytics of a trainer,1000,15,14,21,25,35,10,61,0.000%,2.00217,1.51,0.30
+HTTP Request for admin dashboard counts,1000,8,8,11,13,20,5,65,0.000%,2.00222,0.79,0.28
+HTTP Request for workshop analytics list,1000,13,12,18,21,30,9,55,0.000%,2.00220,1.15,0.29
+HTTP Request for workshop analytics overview,1000,14,14,19,22,30,10,102,0.000%,2.00226,1.20,0.30
+HTTP Request for workshop analytics of a workshop,1000,14,14,19,22,29,10,67,0.000%,2.00239,2.46,0.30
+HTTP Request for session calendar,1000,6,6,8,9,12,4,25,0.000%,2.00248,0.89,0.27
+HTTP Request for trainer details in admin,1000,11,11,14,16,22,8,33,0.000%,2.00250,1.73,0.28
+HTTP Request for questions of a session,1000,5,5,7,7,10,3,43,0.000%,2.00257,2.87,0.28
+HTTP Request for responses of a session,1000,4,4,5,6,9,3,30,0.000%,2.00258,0.64,0.28
+HTTP Request for participant types,1000,4,4,6,6,9,3,34,0.000%,2.00260,5.15,0.27
+HTTP Request for required fields of a participant type,1000,4,4,5,6,8,2,21,0.000%,2.00260,0.82,0.31
+HTTP Request for participants,1000,70,66,87,99,128,51,180,0.000%,2.00234,86.85,0.26
+HTTP Request for sessions of a participant,1000,4,5,6,7,9,3,40,0.000%,2.00256,1.23,0.28
+HTTP Request for sessions,1000,11,10,14,16,37,7,72,0.000%,2.00254,2.47,0.25
+HTTP Request for sessions of a workshop,1000,9,8,11,13,23,6,53,0.000%,2.00254,1.69,0.28
+HTTP Request for dashboard of a session,1000,15,14,19,21,28,10,57,0.000%,2.00252,2.10,0.28
+HTTP Request for participants of a session,1000,80,71,108,122,155,54,249,0.000%,2.00231,171.21,0.28
+HTTP Request for trainers,1000,5,5,7,9,12,3,31,0.000%,2.00258,1.35,0.25
+HTTP Request for trainer details,1000,6,6,9,10,13,4,49,0.000%,2.00258,1.82,0.27
+HTTP Request for workshops,1000,4,4,7,8,11,3,21,0.000%,2.00260,1.07,0.26
+HTTP Request for details of a workshop,1000,10,9,14,15,22,6,53,0.000%,2.00259,10.99,0.26
+TOTAL,29000,15,11,27,65,91,2,249,0.000%,58.01265,322.50,8.13
